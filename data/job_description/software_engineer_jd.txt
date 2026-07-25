@@ -1,0 +1,17 @@
+Software Engineer
+
+Requirements:
+- Python
+- SQL
+- Docker
+- Git
+- AWS
+
+Experience:
+2+ years
+
+Education:
+Bachelor of Engineering
+
+Responsibilities:
+Develop scalable applications using Python and SQL.
