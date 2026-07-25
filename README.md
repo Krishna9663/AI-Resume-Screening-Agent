@@ -95,9 +95,19 @@ pip install -r requirements.txt
 
 Create a file named `.env` in the project root:
 
+in the .env file paste your key
+
 ```env
 GROQ_API_KEY=your_groq_api_key_here
 ```
+
+### Load a key
+
+```bash
+pip install python-dotenv
+```
+
+
 
 
 ###  Run the Application
